@@ -7,3 +7,7 @@ __pycache__/
 *.tif
 *.tiff
 EOF
+
+.venv/
+.venv_backup/
+.idea/
