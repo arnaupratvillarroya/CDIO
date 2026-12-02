@@ -6,9 +6,9 @@
   "residual_std": 3.7306289103635217,
   "prediction_interval_formula": "yhat +/- 1.96 * sigma * sqrt(1 + h/n)",
   "metrics_2025": {
-    "RMSE": 5.187583880883652,
-    "MAE": 4.902580531753761,
-    "R2": -9.434616573199811
+    "RMSE": 5.187583880883653,
+    "MAE": 4.902580531753763,
+    "R2": -9.434616573199815
   },
   "observations_inside_95_interval": 6,
   "total_observations": 6,
