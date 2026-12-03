@@ -23,17 +23,21 @@ import rasterio
 from scipy.spatial import cKDTree
 from skimage.filters import threshold_otsu
 from skimage.measure import find_contours
+import pandas as pd
 
 
 def read_gt(path):
-    pts = []
-    with open(path, newline="", encoding="utf-8") as f:
-        for row in csv.reader(f):
-            try:
-                pts.append((float(row[0]), float(row[1])))
-            except (ValueError, IndexError):
-                continue  # capçalera o línia buida
-    return np.array(pts)
+    for sep in [',', '\t', ';', r'\s+']:
+        try:
+            df = pd.read_csv(path, sep=sep, engine='python')
+            num_df = df.select_dtypes(include=[np.number])
+            if len(num_df.columns) >= 2:
+                coords = num_df.iloc[:, :2].dropna().values
+                if len(coords) > 0:
+                    return coords
+        except Exception:
+            continue
+    raise ValueError(f"No s'han pogut carregar les coordenades de: {path}")
 
 
 def estimate_coastline(green_path, nir_path):
