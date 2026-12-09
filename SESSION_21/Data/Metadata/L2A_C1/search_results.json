@@ -1,0 +1,773 @@
+[
+    {
+        "id": "S2B_T31TDF_20261127T104907_L2A",
+        "datetime": "2026-11-27 10:49:43.985000+00:00",
+        "grid_code": "MGRS-31TDF",
+        "tile_id": "S2B_OPER_MSI_L2A_TL_2BPS_20261127T143503_A050799_T31TDF_N05.13",
+        "processing_baseline": "05.13",
+        "target_tile_match": true,
+        "cloud_cover": 6.959625,
+        "properties": {
+            "created": "2026-11-27T15:44:45.502Z",
+            "platform": "sentinel-2b",
+            "constellation": "sentinel-2",
+            "instruments": [
+                "msi"
+            ],
+            "eo:cloud_cover": 6.959625,
+            "proj:centroid": {
+                "lat": 41.05543,
+                "lon": 2.46282
+            },
+            "mgrs:utm_zone": 31,
+            "mgrs:latitude_band": "T",
+            "mgrs:grid_square": "DF",
+            "grid:code": "MGRS-31TDF",
+            "view:azimuth": 160.43529886901155,
+            "view:incidence_angle": 2.8685822468757523,
+            "view:sun_azimuth": 167.45883055455,
+            "view:sun_elevation": 26.785539032045797,
+            "s2:tile_id": "S2B_OPER_MSI_L2A_TL_2BPS_20261127T143503_A050799_T31TDF_N05.13",
+            "s2:degraded_msi_data_percentage": 0.012,
+            "s2:nodata_pixel_percentage": 0,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.120365,
+            "s2:vegetation_percentage": 4.996556,
+            "s2:not_vegetated_percentage": 2.946191,
+            "s2:water_percentage": 84.682518,
+            "s2:unclassified_percentage": 0.006105,
+            "s2:medium_proba_clouds_percentage": 0.248383,
+            "s2:high_proba_clouds_percentage": 0.035448,
+            "s2:thin_cirrus_percentage": 6.675794,
+            "s2:snow_ice_percentage": 9e-05,
+            "s2:product_type": "S2MSI2A",
+            "s2:processing_baseline": "05.13",
+            "s2:product_uri": "S2B_MSIL2A_20261127T104309_N0513_R008_T31TDF_20261127T143503.SAFE",
+            "s2:generation_time": "2026-11-27T14:35:03.000000Z",
+            "s2:datatake_id": "GS2B_20261127T104309_050799_N05.13",
+            "s2:datatake_type": "INS-NOBS",
+            "s2:datastrip_id": "S2B_OPER_MSI_L2A_DS_2BPS_20261127T143503_S20261127T104907_N05.13",
+            "s2:reflectance_conversion_factor": 1.02587083497892,
+            "datetime": "2026-11-27T10:49:43.985000Z",
+            "earthsearch:payload_id": "roda-sentinel-2-c1-l2a/workflow-sentinel-2-c1-l2a-to-stac/a40ca24ef0989ff35ce4dfd910368edc",
+            "storage:platform": "AWS",
+            "storage:region": "us-west-2",
+            "storage:requester_pays": false,
+            "processing:software": {
+                "sentinel-2-c1-l2a-to-stac": "v2025.06.17"
+            },
+            "updated": "2026-11-27T15:44:45.502Z",
+            "proj:code": "EPSG:32631"
+        },
+        "assets": {
+            "red": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B04.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B04",
+                            "common_name": "red",
+                            "center_wavelength": 0.665,
+                            "full_width_half_max": 0.038
+                        }
+                    ],
+                    "gsd": 10,
+                    "proj:shape": [
+                        10980,
+                        10980
+                    ],
+                    "proj:transform": [
+                        10,
+                        0,
+                        399960,
+                        0,
+                        -10,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 10,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "1220085032f5d6c550c224bdeae4ed8b9d14bb1c8ea278ae20e0a8eef12629fbf08a",
+                    "file:size": 155558131
+                }
+            },
+            "green": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B03.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B03",
+                            "common_name": "green",
+                            "center_wavelength": 0.56,
+                            "full_width_half_max": 0.045
+                        }
+                    ],
+                    "gsd": 10,
+                    "proj:shape": [
+                        10980,
+                        10980
+                    ],
+                    "proj:transform": [
+                        10,
+                        0,
+                        399960,
+                        0,
+                        -10,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 10,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "12202eb6e57422cc9e436f4bd6b490c323f565b31a71fba8c61f93bb0c7ed957e947",
+                    "file:size": 164944325
+                }
+            },
+            "blue": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B02.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B02",
+                            "common_name": "blue",
+                            "center_wavelength": 0.49,
+                            "full_width_half_max": 0.098
+                        }
+                    ],
+                    "gsd": 10,
+                    "proj:shape": [
+                        10980,
+                        10980
+                    ],
+                    "proj:transform": [
+                        10,
+                        0,
+                        399960,
+                        0,
+                        -10,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 10,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "1220bb34b65ae6b98c0c9f78abfc98e2473a871c347a772bf52ed93db3a5b4810602",
+                    "file:size": 175818237
+                }
+            },
+            "visual": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/TCI.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B04",
+                            "common_name": "red",
+                            "center_wavelength": 0.665,
+                            "full_width_half_max": 0.038
+                        },
+                        {
+                            "name": "B03",
+                            "common_name": "green",
+                            "center_wavelength": 0.56,
+                            "full_width_half_max": 0.045
+                        },
+                        {
+                            "name": "B02",
+                            "common_name": "blue",
+                            "center_wavelength": 0.49,
+                            "full_width_half_max": 0.098
+                        }
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 10
+                        },
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 10
+                        },
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 10
+                        }
+                    ],
+                    "gsd": 10,
+                    "proj:shape": [
+                        10980,
+                        10980
+                    ],
+                    "proj:transform": [
+                        10,
+                        0,
+                        399960,
+                        0,
+                        -10,
+                        4600020
+                    ],
+                    "file:checksum": "122005c1e5997dfd1e5bd4dfdb6e9f9fcd3594430f62a0ff477f1df83244eaf6a7a4",
+                    "file:size": 191129632
+                }
+            },
+            "nir": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B08.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B08",
+                            "common_name": "nir",
+                            "center_wavelength": 0.842,
+                            "full_width_half_max": 0.145
+                        }
+                    ],
+                    "gsd": 10,
+                    "proj:shape": [
+                        10980,
+                        10980
+                    ],
+                    "proj:transform": [
+                        10,
+                        0,
+                        399960,
+                        0,
+                        -10,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 10,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "12205a992b48dd0069f008442c775e219804975d8ad07cb9c866f17b361bb61dfa47",
+                    "file:size": 155812371
+                }
+            },
+            "swir22": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B12.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B12",
+                            "common_name": "swir22",
+                            "center_wavelength": 2.19,
+                            "full_width_half_max": 0.242
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "1220b6f2649833aab8dafff088deb24e710480caa692d06f1f791ad78494596e22ce",
+                    "file:size": 37441759
+                }
+            },
+            "rededge2": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B06.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B06",
+                            "common_name": "rededge",
+                            "center_wavelength": 0.74,
+                            "full_width_half_max": 0.018
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "12207cc7041b4c70ce43d7cae87f0c0edaeaf5e28bc21e6da6f56a215064deb9ab36",
+                    "file:size": 39592841
+                }
+            },
+            "rededge3": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B07.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B07",
+                            "common_name": "rededge",
+                            "center_wavelength": 0.783,
+                            "full_width_half_max": 0.028
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "12206159340926f766204224140c9e4610350062642b023ba77b38fcd322a8f8ae82",
+                    "file:size": 39663738
+                }
+            },
+            "rededge1": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B05.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B05",
+                            "common_name": "rededge",
+                            "center_wavelength": 0.704,
+                            "full_width_half_max": 0.019
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "122058c2a5ce6b3578dd7bc34235704f6e2989f1f86157af0b678820f2c9ebe0b4ab",
+                    "file:size": 38891083
+                }
+            },
+            "swir16": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B11.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B11",
+                            "common_name": "swir16",
+                            "center_wavelength": 1.61,
+                            "full_width_half_max": 0.143
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "122061af7fc3c6be114ec53a6bd5699a00ebe72845972bbe67a8758227fab8125072",
+                    "file:size": 36193682
+                }
+            },
+            "wvp": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/WVP.tif",
+                "extra_fields": {
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "unit": "cm",
+                            "scale": 0.001,
+                            "offset": 0
+                        }
+                    ],
+                    "file:checksum": "1220b67b3dbfecf2aa5d7dbd7660d6bfb65a1c814c5586eba6c7990ea29d5198592f",
+                    "file:size": 4564068
+                }
+            },
+            "nir08": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B8A.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B8A",
+                            "common_name": "nir08",
+                            "center_wavelength": 0.865,
+                            "full_width_half_max": 0.033
+                        }
+                    ],
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "1220b2dc9ef7a8a516afe0f3639632d27dedd226a4336ac55ce30d6afc2f6da35f12",
+                    "file:size": 39901601
+                }
+            },
+            "scl": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/SCL.tif",
+                "extra_fields": {
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 20
+                        }
+                    ],
+                    "file:checksum": "1220d7e15c7a4305700d75a6d089946dc383d9138bb77e4e1bb80409d1075045a9ff",
+                    "file:size": 827089
+                }
+            },
+            "aot": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/AOT.tif",
+                "extra_fields": {
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 20,
+                            "scale": 0.001,
+                            "offset": 0
+                        }
+                    ],
+                    "file:checksum": "1220db5b116de5a040838a9f9c5464c0517192013affdad04780de984cdc49176315",
+                    "file:size": 361184
+                }
+            },
+            "coastal": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B01.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B01",
+                            "common_name": "coastal",
+                            "center_wavelength": 0.443,
+                            "full_width_half_max": 0.027
+                        }
+                    ],
+                    "gsd": 60,
+                    "proj:shape": [
+                        1830,
+                        1830
+                    ],
+                    "proj:transform": [
+                        60,
+                        0,
+                        399960,
+                        0,
+                        -60,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 60,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "1220808ad1186c9d3ea61f86f84714883e5f38cab8f2862ee2d0a72c96eddf9239ea",
+                    "file:size": 4207380
+                }
+            },
+            "nir09": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/B09.tif",
+                "extra_fields": {
+                    "eo:bands": [
+                        {
+                            "name": "B09",
+                            "common_name": "nir09",
+                            "center_wavelength": 0.945,
+                            "full_width_half_max": 0.026
+                        }
+                    ],
+                    "gsd": 60,
+                    "proj:shape": [
+                        1830,
+                        1830
+                    ],
+                    "proj:transform": [
+                        60,
+                        0,
+                        399960,
+                        0,
+                        -60,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint16",
+                            "spatial_resolution": 60,
+                            "scale": 0.0001,
+                            "offset": -0.1
+                        }
+                    ],
+                    "file:checksum": "12208472d7ad87d5ba9c1a279df9e68aa387238c4194c8852bc5a71bf6ff66e3eb81",
+                    "file:size": 4402891
+                }
+            },
+            "cloud": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/CLD_20m.tif",
+                "extra_fields": {
+                    "gsd": 20,
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 20
+                        }
+                    ],
+                    "file:checksum": "1220b11e00baac7a744a51bee70ea80e3e74268a5b7717579be4f10a03405850cf13",
+                    "file:size": 654835
+                }
+            },
+            "snow": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/SNW_20m.tif",
+                "extra_fields": {
+                    "proj:shape": [
+                        5490,
+                        5490
+                    ],
+                    "proj:transform": [
+                        20,
+                        0,
+                        399960,
+                        0,
+                        -20,
+                        4600020
+                    ],
+                    "raster:bands": [
+                        {
+                            "nodata": 0,
+                            "data_type": "uint8",
+                            "spatial_resolution": 20
+                        }
+                    ],
+                    "file:checksum": "12205804a4bd8fa36c07d36c9d41b2905200b832654d45cdea46b249f99c5e11578b",
+                    "file:size": 56854
+                }
+            },
+            "preview": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/L2A_PVI.tif",
+                "extra_fields": {
+                    "gsd": 320,
+                    "proj:shape": [
+                        343,
+                        343
+                    ],
+                    "proj:transform": [
+                        320,
+                        0,
+                        399960,
+                        0,
+                        -320,
+                        4600020
+                    ],
+                    "eo:bands": [
+                        {
+                            "name": "B04",
+                            "common_name": "red",
+                            "center_wavelength": 0.665,
+                            "full_width_half_max": 0.038
+                        },
+                        {
+                            "name": "B03",
+                            "common_name": "green",
+                            "center_wavelength": 0.56,
+                            "full_width_half_max": 0.045
+                        },
+                        {
+                            "name": "B02",
+                            "common_name": "blue",
+                            "center_wavelength": 0.49,
+                            "full_width_half_max": 0.098
+                        }
+                    ],
+                    "file:checksum": "1220d04b28023ba8eccf4164caa49bc27e54599b2bedee414feeff33e1cf93b049f3",
+                    "file:size": 169750
+                }
+            },
+            "granule_metadata": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/metadata.xml",
+                "extra_fields": {
+                    "file:checksum": "1220e5c841f393b9216cce8e7ee66be39f5fc792e7f7580d6d93ec9dd88b25f1482d",
+                    "file:size": 626472
+                }
+            },
+            "tileinfo_metadata": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/tileInfo.json",
+                "extra_fields": {
+                    "file:checksum": "1220b78655d2a5628d9559978c0054f91ad4b466daeaec9e8c14f2150b9f3b6d6718",
+                    "file:size": 1494
+                }
+            },
+            "product_metadata": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/product_metadata.xml",
+                "extra_fields": {
+                    "file:checksum": "12206da3435d5fe158128d3447623dd0bf7d1acdfc73dce779f3f58d3fd2ef78ed2d",
+                    "file:size": 54058
+                }
+            },
+            "thumbnail": {
+                "href": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/31/T/DF/2026/11/S2B_T31TDF_20261127T104907_L2A/L2A_PVI.jpg",
+                "extra_fields": {
+                    "file:checksum": "12206b9551c9613352ec5095c1a220ea4e225a943c77e4c6db36c8371f73f13d6eed",
+                    "file:size": 10549
+                }
+            }
+        }
+    }
+]

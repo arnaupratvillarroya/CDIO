@@ -1,0 +1,3 @@
+sheet,filename,Make,Model,DateTime,DateTimeOriginal,ExposureTime,FNumber,ISOSpeedRatings,PhotographicSensitivity,ExposureBiasValue,MeteringMode,Flash,WhiteBalance,ColorSpace,FocalLength,LensModel,Orientation
+dark,dark_sheet.webp.jpg,samsung,Galaxy S24 FE,2026:11:27 11:32:36,2026:11:27 11:32:36,0.003937007,1.8,25,NOT AVAILABLE,0.0,2,0,0,65535,5.4,NOT AVAILABLE,6
+bright,bright_sheet.webp.jpg,samsung,Galaxy S24 FE,2026:11:27 11:31:39,2026:11:27 11:31:39,0.000282805,1.8,25,NOT AVAILABLE,0.0,2,0,0,65535,5.4,NOT AVAILABLE,6

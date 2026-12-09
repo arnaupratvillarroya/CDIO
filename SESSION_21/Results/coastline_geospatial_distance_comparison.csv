@@ -1,0 +1,5 @@
+scenario_1,scenario_2,coastline_pixels_1,coastline_pixels_2,mean_distance_m,median_distance_m,p95_distance_m,maximum_nearest_distance_m,hausdorff_distance_m,within_5m_percent,within_10m_percent,within_15m_percent
+A_L2A_original,B_L2A_geometric,710,710,5.441824185414181,4.898533760119673,8.039628909294418,8.039628909294418,8.039628909294418,82.53521126760563,100.0,100.0
+C_L1C_radiometric,D_L1C_radiometric_geometric,710,710,5.44890727196652,4.898533760119673,8.039628909294418,8.039628909294418,8.039628909294418,82.25352112676056,100.0,100.0
+A_L2A_original,C_L1C_radiometric,710,710,0.15492957746478872,0.0,0.0,10.0,10.0,98.45070422535211,100.0,100.0
+B_L2A_geometric,D_L1C_radiometric_geometric,710,710,0.15492957746478872,0.0,0.0,10.0,10.0,98.45070422535211,100.0,100.0

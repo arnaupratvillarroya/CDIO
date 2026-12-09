@@ -1,0 +1,5 @@
+scenario_1,scenario_2,common_valid_pixels,water_agreement_percent,water_iou,water_different_pixels,coastline_agreement_percent,coastline_iou,coastline_different_pixels
+A_L2A_original,B_L2A_geometric,298861,100.0,1.0,0,100.0,1.0,0
+C_L1C_radiometric,D_L1C_radiometric_geometric,298869,100.0,1.0,0,100.0,1.0,0
+A_L2A_original,C_L1C_radiometric,298861,99.98059298469857,0.9996314465089088,58,99.96486661023017,0.9063336306868867,105
+B_L2A_geometric,D_L1C_radiometric_geometric,298861,99.98059298469857,0.9996314465089088,58,99.96486661023017,0.9063336306868867,105

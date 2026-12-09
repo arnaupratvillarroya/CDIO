@@ -1,0 +1,5 @@
+band,input_tif,dn_dark,dn_bright,rho_dark,rho_bright,output_tif
+B02,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\L1C_B02.tif,,,,,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\radiometrically_corrected\L1C_B02_reflectance.tif
+B03,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\L1C_B03.tif,,,,,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\radiometrically_corrected\L1C_B03_reflectance.tif
+B04,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\L1C_B04.tif,,,,,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\radiometrically_corrected\L1C_B04_reflectance.tif
+B08,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\L1C_B08.tif,,,,,C:\Users\Usuario\Desktop\CDIO\SESSION_21\Data\radiometrically_corrected\L1C_B08_reflectance.tif

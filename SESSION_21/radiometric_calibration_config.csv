@@ -1,0 +1,5 @@
+band,input_tif,dn_dark,dn_bright,rho_dark,rho_bright,output_tif
+B02,../data/images_l1c_mt_1/S2B_31TDF_20261127_0_L1C_blue.tif,2253.0,5150.0,0.05250000208616257,0.5424999594688416,Results/C_L1C_radiometric/B02_reflectance.tif
+B03,../data/images_l1c_mt_1/S2B_31TDF_20261127_0_L1C_green.tif,1894.0,5037.0,0.04899998754262924,0.5502999424934387,Results/C_L1C_radiometric/B03_reflectance.tif
+B04,../data/images_l1c_mt_1/S2B_31TDF_20261127_0_L1C_red.tif,1807.0,5495.0,0.06030000001192093,0.5570999383926392,Results/C_L1C_radiometric/B04_reflectance.tif
+B08,../data/images_l1c_mt_1/S2B_31TDF_20261127_0_L1C_nir.tif,1882.0,5613.0,0.08279999345541,0.562999963760376,Results/C_L1C_radiometric/B08_reflectance.tif

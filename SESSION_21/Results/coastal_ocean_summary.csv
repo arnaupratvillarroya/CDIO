@@ -1,0 +1,5 @@
+scenario,valid_pixels,components_total,components_selected,raw_water_pixels,ocean_pixels,removed_inland_pixels,land_pixels,coastline_pixels,ocean_percentage
+A_L2A_original,298861,20,1,157355,156243,1112,142618,710,52.279487788637525
+B_L2A_geometric,298861,20,1,157355,156243,1112,142618,710,52.279487788637525
+C_L1C_radiometric,298869,23,1,157339,156262,1077,142607,710,52.2844456935982
+D_L1C_radiometric_geometric,298869,23,1,157339,156262,1077,142607,710,52.2844456935982

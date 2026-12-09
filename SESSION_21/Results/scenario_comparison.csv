@@ -1,0 +1,5 @@
+scenario,valid_pixels,water_pixels,land_pixels,coastline_pixels,water_percentage,ndwi_above_one,ndwi_below_minus_one
+A_L2A_original,298861,157355,141506,1066,52.65156711648559,810,0
+B_L2A_geometric,298861,157355,141506,1066,52.65156711648559,810,0
+C_L1C_radiometric,298869,157339,141530,1071,52.64480424533826,99445,0
+D_L1C_radiometric_geometric,298869,157339,141530,1071,52.64480424533826,99445,0

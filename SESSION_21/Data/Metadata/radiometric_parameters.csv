@@ -1,0 +1,9 @@
+band,level,local_geotiff_offset,local_geotiff_scale,offset_applied_to_stored_data,offset_dn,physical_offset,processing_baseline,quantification_value,scale,scene_id,source,spatial_resolution,stac_data_type,stac_nodata
+B02,L1C,,,False,-1000.0,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L1C,Product XML,,,
+B03,L1C,,,False,-1000.0,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L1C,Product XML,,,
+B04,L1C,,,False,-1000.0,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L1C,Product XML,,,
+B08,L1C,,,False,-1000.0,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L1C,Product XML,,,
+B02,L2A,0.0,1.0,True,,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L2A,Earth Search STAC COG metadata,10,uint16,0
+B03,L2A,0.0,1.0,True,,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L2A,Earth Search STAC COG metadata,10,uint16,0
+B04,L2A,0.0,1.0,True,,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L2A,Earth Search STAC COG metadata,10,uint16,0
+B08,L2A,0.0,1.0,True,,-0.1,05.13,10000.0,0.0001,S2B_31TDF_20261127_0_L2A,Earth Search STAC COG metadata,10,uint16,0

@@ -1,0 +1,5 @@
+scene_id,collection,band,scale,offset,nodata,output_file
+S2B_T31TDF_20261127T104907_L2A,sentinel-2-c1-l2a,blue,0.0001,-0.1,0,C:\Users\ericg\OneDrive\Desktop\CDIO\CDIO\data\images_l2a_c1_mt_1\S2B_T31TDF_20261127T104907_L2A_blue.tif
+S2B_T31TDF_20261127T104907_L2A,sentinel-2-c1-l2a,green,0.0001,-0.1,0,C:\Users\ericg\OneDrive\Desktop\CDIO\CDIO\data\images_l2a_c1_mt_1\S2B_T31TDF_20261127T104907_L2A_green.tif
+S2B_T31TDF_20261127T104907_L2A,sentinel-2-c1-l2a,red,0.0001,-0.1,0,C:\Users\ericg\OneDrive\Desktop\CDIO\CDIO\data\images_l2a_c1_mt_1\S2B_T31TDF_20261127T104907_L2A_red.tif
+S2B_T31TDF_20261127T104907_L2A,sentinel-2-c1-l2a,nir,0.0001,-0.1,0,C:\Users\ericg\OneDrive\Desktop\CDIO\CDIO\data\images_l2a_c1_mt_1\S2B_T31TDF_20261127T104907_L2A_nir.tif

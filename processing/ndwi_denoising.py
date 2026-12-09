@@ -50,17 +50,7 @@ bandes_requerides = ["red", "green", "blue", "nir"]
 
 # Rangs temporals centrats en les dates exactes del Ground Truth + 2025
 DATE_RANGES = [
-    "2015-07-20/2015-08-20",  # OrtoAMBG 2015-08-05
-    "2016-06-25/2016-07-25",  # OrtoAMBG 2016-07-10
-    "2016-09-05/2016-10-05",  # OrtoICGC 2016-09-19
-    "2017-05-10/2017-06-10",  # OrtoICGC 2017-05-25 (GT 2017-05-23)
-    "2017-08-10/2017-09-10",  # OrtoAMBG 2017-08-25
-    "2018-06-18/2018-07-18",  # OrtoICGC 2018-07-03
-    "2019-05-08/2019-06-08",  # OrtoICGC 2019-05-23 (GT 2019-05-23)
-    "2020-05-20/2020-06-20",  # OrtoICGC 2020-06-05
-    "2021-05-25/2021-06-25",  # Añadido para cubrir Ground Truth 2021-06-11
-    "2022-09-01/2022-10-01",  # OrtoAMBG 2022-09-17
-    "2025-01-01/2025-07-01",  # Imatges actuals 2025
+    "2026-11-27T00:00:00Z/2026-11-27T23:59:59Z",
 ]
 
 
@@ -206,8 +196,16 @@ if __name__ == "__main__":
             datetime=date_range,
         )
         for item in search.items():
-            if item.properties.get("eo:cloud_cover", 100.0) < MAX_CLOUD_COVER_PERCENTAGE:
-                items_dict[item.id] = item
+            cloud_cover = item.properties.get("eo:cloud_cover", 100.0)
+
+    print(
+        f"Escena: {item.id} | "
+        f"Fecha: {item.datetime} | "
+        f"Nubes: {cloud_cover:.2f}%"
+    )
+
+    if cloud_cover < MAX_CLOUD_COVER_PERCENTAGE:
+        items_dict[item.id] = item
 
     items = list(items_dict.values())
     print(f"S'han trobat {len(items)} imatges netes en total.\n")

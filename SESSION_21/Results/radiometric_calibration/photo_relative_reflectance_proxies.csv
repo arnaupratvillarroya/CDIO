@@ -1,0 +1,5 @@
+channel,dark_linear_srgb,bright_linear_srgb,interpretation
+red,0.00518152,0.38132601,"Relative linearized sRGB proxy, NOT physical reflectance"
+green,0.01096009,0.41788507,"Relative linearized sRGB proxy, NOT physical reflectance"
+blue,0.01764195,0.43415364,"Relative linearized sRGB proxy, NOT physical reflectance"
+luminance,0.0100383,0.41089277,"Relative linearized sRGB proxy, NOT physical reflectance"

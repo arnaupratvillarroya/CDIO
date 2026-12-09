@@ -1,0 +1,24 @@
+{
+  "name" : "S2B_MSIL1C_20261127T104309_N0513_R008_T31TDF_20261127T141421",
+  "id" : "6184ef95-9309-4e48-b644-187fad291eac",
+  "path" : "products/2026/11/27/S2B_MSIL1C_20261127T104309_N0513_R008_T31TDF_20261127T141421",
+  "timestamp" : "2026-11-27T10:43:09.024Z",
+  "datatakeIdentifier" : "GS2B_20261127T104309_050799_N05.13",
+  "sciHubIngestion" : "2026-11-27T14:53:50.144828Z",
+  "s3Ingestion" : "2026-11-27T15:02:31.111Z",
+  "tiles" : [ {
+    "path" : "tiles/31/T/DF/2026/11/27/0",
+    "timestamp" : "2026-11-27T10:49:43.985Z",
+    "utmZone" : 31,
+    "latitudeBand" : "T",
+    "gridSquare" : "DF",
+    "datastrip" : {
+      "id" : "S2B_OPER_MSI_L1C_DS_2BPS_20261127T141421_S20261127T104907_N05.13",
+      "path" : "products/2026/11/27/S2B_MSIL1C_20261127T104309_N0513_R008_T31TDF_20261127T141421/datastrip/0"
+    }
+  } ],
+  "datastrips" : [ {
+    "id" : "S2B_OPER_MSI_L1C_DS_2BPS_20261127T141421_S20261127T104907_N05.13",
+    "path" : "products/2026/11/27/S2B_MSIL1C_20261127T104309_N0513_R008_T31TDF_20261127T141421/datastrip/0"
+  } ]
+}
